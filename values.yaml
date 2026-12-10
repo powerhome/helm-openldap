@@ -86,6 +86,8 @@ extraLabels: {}
 
 service:
   annotations: {}
+  ## Labels added only to the main Service, not to the other resources extraLabels covers
+  labels: {}
   ## If service type NodePort, define the value here
   #ldapPortNodePort:
   #sslLdapPortNodePort:
